@@ -1,5 +1,380 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T11:05:12+08:00",
-  "matches": []
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T11:09:40+08:00",
+  "matches": [
+    {
+      "id": "周六001",
+      "league": "澳超",
+      "home": "西悉尼",
+      "away": "纽喷气机",
+      "home_en": "Western Sydney Wanderers",
+      "away_en": "Newcastle Jets",
+      "kickoff": "2026-12-26T16:40:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.52,
+        4.35,
+        3.97
+      ],
+      "rqspf": [
+        2.5,
+        3.75,
+        2.12
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六002",
+      "league": "英超",
+      "home": "维拉",
+      "away": "利兹联",
+      "home_en": "Aston Villa",
+      "away_en": "Leeds United",
+      "kickoff": "2026-12-26T20:30:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.95,
+        3.2,
+        3.18
+      ],
+      "rqspf": [
+        4.2,
+        3.48,
+        1.63
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六003",
+      "league": "英冠",
+      "home": "谢菲联",
+      "away": "米堡",
+      "home_en": "Sheffield United",
+      "away_en": "Middlesbrough",
+      "kickoff": "2026-12-26T20:30:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.08,
+        3.28,
+        1.96
+      ],
+      "rqspf": [
+        1.63,
+        3.72,
+        3.9
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六004",
+      "league": "英冠",
+      "home": "博尔顿",
+      "away": "伯恩利",
+      "home_en": "Bolton Wanderers",
+      "away_en": "Burnley",
+      "kickoff": "2026-12-26T20:30:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.3,
+        3.35,
+        2.46
+      ],
+      "rqspf": [
+        4.75,
+        4.18,
+        1.45
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六005",
+      "league": "英超",
+      "home": "埃弗顿",
+      "away": "桑德兰",
+      "home_en": "Everton",
+      "away_en": "Sunderland",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.64,
+        3.25,
+        4.5
+      ],
+      "rqspf": [
+        3.3,
+        3.1,
+        1.95
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六006",
+      "league": "英超",
+      "home": "热刺",
+      "away": "伯恩茅斯",
+      "home_en": "Tottenham Hotspur",
+      "away_en": "AFC Bournemouth",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.08,
+        3.15,
+        2.93
+      ],
+      "rqspf": [
+        4.25,
+        3.8,
+        1.56
+      ],
+      "pinnacle": [],
+      "single": true
+    },
+    {
+      "id": "周六007",
+      "league": "英超",
+      "home": "伊普斯",
+      "away": "布伦特",
+      "home_en": "Ipswich Town",
+      "away_en": "Brentford",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        4.5,
+        3.85,
+        1.52
+      ],
+      "rqspf": [
+        2.15,
+        3.45,
+        2.6
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六008",
+      "league": "英冠",
+      "home": "普雷斯顿",
+      "away": "德比郡",
+      "home_en": "",
+      "away_en": "Derby County",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.34,
+        3.05,
+        2.6
+      ],
+      "rqspf": [
+        5.2,
+        3.95,
+        1.44
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六009",
+      "league": "英冠",
+      "home": "斯托克城",
+      "away": "雷克斯",
+      "home_en": "Stoke City",
+      "away_en": "Wrexham",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.98,
+        2.87,
+        3.5
+      ],
+      "rqspf": [
+        4.35,
+        3.42,
+        1.62
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六010",
+      "league": "英冠",
+      "home": "西汉姆联",
+      "away": "诺维奇",
+      "home_en": "West Ham United",
+      "away_en": "",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.62,
+        3.55,
+        4.15
+      ],
+      "rqspf": [
+        2.82,
+        3.57,
+        1.98
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六011",
+      "league": "英冠",
+      "home": "伍尔弗汉普顿",
+      "away": "斯旺西",
+      "home_en": "Wolverhampton",
+      "away_en": "Swansea City",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.4,
+        4.05,
+        5.6
+      ],
+      "rqspf": [
+        2.3,
+        3.43,
+        2.42
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六012",
+      "league": "英冠",
+      "home": "加的夫城",
+      "away": "米尔沃尔",
+      "home_en": "",
+      "away_en": "Millwall",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.9,
+        3.65,
+        2.95
+      ],
+      "rqspf": [
+        3.45,
+        4.0,
+        1.67
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六013",
+      "league": "英冠",
+      "home": "布莱克本",
+      "away": "伯明翰",
+      "home_en": "Blackburn Rovers",
+      "away_en": "Birmingham City",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.2,
+        3.27,
+        1.92
+      ],
+      "rqspf": [
+        1.66,
+        3.7,
+        3.75
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六014",
+      "league": "英冠",
+      "home": "林肯城",
+      "away": "西布罗姆",
+      "home_en": "Lincoln City",
+      "away_en": "West Bromwich Albion",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.55,
+        2.95,
+        1.93
+      ],
+      "rqspf": [
+        1.66,
+        3.48,
+        4.0
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六015",
+      "league": "英冠",
+      "home": "查尔顿",
+      "away": "南安普敦",
+      "home_en": "Charlton Athletic",
+      "away_en": "Southampton",
+      "kickoff": "2026-12-26T23:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.7,
+        3.56,
+        1.7
+      ],
+      "rqspf": [
+        1.86,
+        3.62,
+        3.08
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六016",
+      "league": "英超",
+      "home": "赫尔城",
+      "away": "利物浦",
+      "home_en": "Hull City",
+      "away_en": "Liverpool",
+      "kickoff": "2026-12-27T01:30:00+08:00",
+      "hc": 1,
+      "spf": [
+        5.65,
+        4.4,
+        1.36
+      ],
+      "rqspf": [
+        2.54,
+        3.65,
+        2.12
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六017",
+      "league": "英超",
+      "home": "纽卡斯尔",
+      "away": "曼城",
+      "home_en": "Newcastle United",
+      "away_en": "Manchester City",
+      "kickoff": "2026-12-27T04:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.8,
+        3.8,
+        1.63
+      ],
+      "rqspf": [
+        1.92,
+        3.6,
+        2.93
+      ],
+      "pinnacle": [],
+      "single": false
+    }
+  ]
 }
