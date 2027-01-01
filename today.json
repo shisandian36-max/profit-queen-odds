@@ -1,25 +1,201 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T11:10:28+08:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T11:04:31+08:00",
   "matches": [
     {
-      "id": "周四001",
+      "id": "周五001",
       "league": "澳超",
-      "home": "中央海岸水手",
-      "away": "墨尔本城",
-      "home_en": "Central Coast Mariners",
-      "away_en": "Melbourne City",
-      "kickoff": "2026-12-31T16:00:00+08:00",
-      "hc": 1,
+      "home": "西悉尼",
+      "away": "麦克阿瑟FC",
+      "home_en": "Western Sydney Wanderers",
+      "away_en": "Macarthur FC",
+      "kickoff": "2027-01-01T16:00:00+08:00",
+      "hc": -1,
       "spf": [
-        4.47,
-        3.7,
-        1.55
+        1.47,
+        4.27,
+        4.45
       ],
       "rqspf": [
-        2.06,
+        2.4,
+        3.55,
+        2.27
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五002",
+      "league": "英冠",
+      "home": "米尔沃尔",
+      "away": "伍尔弗汉普顿",
+      "home_en": "Millwall",
+      "away_en": "Wolverhampton",
+      "kickoff": "2027-01-01T20:30:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.21,
+        3.2,
+        1.94
+      ],
+      "rqspf": [
+        1.65,
+        3.7,
+        3.8
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五003",
+      "league": "英冠",
+      "home": "伯明翰",
+      "away": "朴次茅斯",
+      "home_en": "Birmingham City",
+      "away_en": "Portsmouth",
+      "kickoff": "2027-01-01T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.6,
         3.4,
-        2.78
+        4.53
+      ],
+      "rqspf": [
+        2.95,
+        3.3,
+        2.01
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五004",
+      "league": "英冠",
+      "home": "沃特福德",
+      "away": "女王巡游",
+      "home_en": "Watford",
+      "away_en": "Queens Park Rangers",
+      "kickoff": "2027-01-01T23:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        2.79,
+        3.15,
+        2.16
+      ],
+      "rqspf": [
+        1.52,
+        3.93,
+        4.4
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五005",
+      "league": "英冠",
+      "home": "西布罗姆",
+      "away": "斯托克城",
+      "home_en": "West Bromwich Albion",
+      "away_en": "Stoke City",
+      "kickoff": "2027-01-01T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.01,
+        3.0,
+        3.25
+      ],
+      "rqspf": [
+        4.25,
+        3.6,
+        1.6
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五006",
+      "league": "英冠",
+      "home": "雷克斯",
+      "away": "博尔顿",
+      "home_en": "Wrexham",
+      "away_en": "Bolton Wanderers",
+      "kickoff": "2027-01-01T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.73,
+        3.35,
+        3.8
+      ],
+      "rqspf": [
+        3.3,
+        3.45,
+        1.83
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五007",
+      "league": "英冠",
+      "home": "德比郡",
+      "away": "布莱克本",
+      "home_en": "Derby County",
+      "away_en": "Blackburn Rovers",
+      "kickoff": "2027-01-01T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.1,
+        3.06,
+        2.97
+      ],
+      "rqspf": [
+        4.45,
+        3.72,
+        1.55
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五008",
+      "league": "英冠",
+      "home": "伯恩利",
+      "away": "谢菲联",
+      "home_en": "Burnley",
+      "away_en": "Sheffield United",
+      "kickoff": "2027-01-02T01:30:00+08:00",
+      "hc": 1,
+      "spf": [
+        2.9,
+        3.15,
+        2.1
+      ],
+      "rqspf": [
+        1.55,
+        3.8,
+        4.35
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周五009",
+      "league": "英超",
+      "home": "利兹联",
+      "away": "埃弗顿",
+      "home_en": "Leeds United",
+      "away_en": "Everton",
+      "kickoff": "2027-01-02T04:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.65,
+        3.3,
+        4.35
+      ],
+      "rqspf": [
+        3.25,
+        3.25,
+        1.91
       ],
       "pinnacle": [],
       "single": false
