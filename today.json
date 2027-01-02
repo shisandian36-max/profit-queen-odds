@@ -1,201 +1,479 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T11:04:31+08:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T11:03:43+08:00",
   "matches": [
     {
-      "id": "周五001",
+      "id": "周六001",
       "league": "澳超",
-      "home": "西悉尼",
-      "away": "麦克阿瑟FC",
-      "home_en": "Western Sydney Wanderers",
-      "away_en": "Macarthur FC",
-      "kickoff": "2027-01-01T16:00:00+08:00",
+      "home": "悉尼FC",
+      "away": "布里斯班",
+      "home_en": "Sydney FC",
+      "away_en": "Brisbane Roar",
+      "kickoff": "2027-01-02T16:40:00+08:00",
       "hc": -1,
       "spf": [
-        1.47,
-        4.27,
+        1.63,
+        3.32,
         4.45
       ],
       "rqspf": [
-        2.4,
-        3.55,
-        2.27
-      ],
-      "pinnacle": [],
-      "single": false
-    },
-    {
-      "id": "周五002",
-      "league": "英冠",
-      "home": "米尔沃尔",
-      "away": "伍尔弗汉普顿",
-      "home_en": "Millwall",
-      "away_en": "Wolverhampton",
-      "kickoff": "2027-01-01T20:30:00+08:00",
-      "hc": 1,
-      "spf": [
-        3.21,
-        3.2,
-        1.94
-      ],
-      "rqspf": [
-        1.65,
-        3.7,
-        3.8
-      ],
-      "pinnacle": [],
-      "single": false
-    },
-    {
-      "id": "周五003",
-      "league": "英冠",
-      "home": "伯明翰",
-      "away": "朴次茅斯",
-      "home_en": "Birmingham City",
-      "away_en": "Portsmouth",
-      "kickoff": "2027-01-01T23:00:00+08:00",
-      "hc": -1,
-      "spf": [
-        1.6,
-        3.4,
-        4.53
-      ],
-      "rqspf": [
         2.95,
-        3.3,
-        2.01
+        3.42,
+        1.97
       ],
       "pinnacle": [],
-      "single": false
+      "single": true
     },
     {
-      "id": "周五004",
-      "league": "英冠",
-      "home": "沃特福德",
-      "away": "女王巡游",
-      "home_en": "Watford",
-      "away_en": "Queens Park Rangers",
-      "kickoff": "2027-01-01T23:00:00+08:00",
-      "hc": 1,
-      "spf": [
-        2.79,
-        3.15,
-        2.16
-      ],
-      "rqspf": [
-        1.52,
-        3.93,
-        4.4
-      ],
-      "pinnacle": [],
-      "single": false
-    },
-    {
-      "id": "周五005",
-      "league": "英冠",
-      "home": "西布罗姆",
-      "away": "斯托克城",
-      "home_en": "West Bromwich Albion",
-      "away_en": "Stoke City",
-      "kickoff": "2027-01-01T23:00:00+08:00",
+      "id": "周六002",
+      "league": "意甲",
+      "home": "卡利亚里",
+      "away": "热那亚",
+      "home_en": "Cagliari",
+      "away_en": "Genoa",
+      "kickoff": "2027-01-02T19:30:00+08:00",
       "hc": -1,
       "spf": [
-        2.01,
-        3.0,
+        2.46,
+        2.74,
+        2.72
+      ],
+      "rqspf": [
+        6.4,
+        3.8,
+        1.39
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六003",
+      "league": "西甲",
+      "home": "巴列卡诺",
+      "away": "马竞",
+      "home_en": "Rayo Vallecano",
+      "away_en": "Atlético Madrid",
+      "kickoff": "2027-01-02T21:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        4.85,
+        3.88,
+        1.48
+      ],
+      "rqspf": [
+        2.2,
+        3.35,
+        2.6
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六004",
+      "league": "意甲",
+      "home": "佛罗伦萨",
+      "away": "拉齐奥",
+      "home_en": "Fiorentina",
+      "away_en": "Lazio",
+      "kickoff": "2027-01-02T22:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.2,
+        3.6,
+        1.82
+      ],
+      "rqspf": [
+        1.73,
+        3.75,
+        3.4
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六005",
+      "league": "意甲",
+      "home": "都灵",
+      "away": "威尼斯",
+      "home_en": "Torino",
+      "away_en": "Venezia",
+      "kickoff": "2027-01-02T22:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.95,
+        3.15,
         3.25
       ],
       "rqspf": [
         4.25,
-        3.6,
-        1.6
+        3.55,
+        1.61
       ],
       "pinnacle": [],
       "single": false
     },
     {
-      "id": "周五006",
-      "league": "英冠",
-      "home": "雷克斯",
-      "away": "博尔顿",
-      "home_en": "Wrexham",
-      "away_en": "Bolton Wanderers",
-      "kickoff": "2027-01-01T23:00:00+08:00",
+      "id": "周六006",
+      "league": "英超",
+      "home": "阿森纳",
+      "away": "伊普斯",
+      "home_en": "Arsenal",
+      "away_en": "Ipswich Town",
+      "kickoff": "2027-01-02T23:00:00+08:00",
+      "hc": -2,
+      "spf": [],
+      "rqspf": [
+        2.25,
+        3.85,
+        2.3
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六007",
+      "league": "英超",
+      "home": "布伦特",
+      "away": "水晶宫",
+      "home_en": "Brentford",
+      "away_en": "Crystal Palace",
+      "kickoff": "2027-01-02T23:00:00+08:00",
       "hc": -1,
       "spf": [
-        1.73,
-        3.35,
-        3.8
+        1.46,
+        4.0,
+        4.9
       ],
       "rqspf": [
+        2.42,
+        3.5,
+        2.28
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六008",
+      "league": "英超",
+      "home": "桑德兰",
+      "away": "赫尔城",
+      "home_en": "Sunderland",
+      "away_en": "Hull City",
+      "kickoff": "2027-01-02T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.84,
+        3.0,
+        3.82
+      ],
+      "rqspf": [
+        3.85,
+        3.35,
+        1.72
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六009",
+      "league": "英超",
+      "home": "利物浦",
+      "away": "考文垂",
+      "home_en": "Liverpool",
+      "away_en": "Coventry City",
+      "kickoff": "2027-01-02T23:00:00+08:00",
+      "hc": -2,
+      "spf": [
+        1.14,
+        6.35,
+        9.5
+      ],
+      "rqspf": [
+        2.42,
+        4.1,
+        2.08
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六010",
+      "league": "英超",
+      "home": "诺丁汉",
+      "away": "富勒姆",
+      "home_en": "Nottingham Forest",
+      "away_en": "Fulham",
+      "kickoff": "2027-01-02T23:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.8,
+        3.2,
+        3.7
+      ],
+      "rqspf": [
+        3.65,
+        3.4,
+        1.75
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六011",
+      "league": "西甲",
+      "home": "莱万特",
+      "away": "巴伦西亚",
+      "home_en": "Levante",
+      "away_en": "Valencia",
+      "kickoff": "2027-01-02T23:15:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.38,
+        3.0,
+        2.6
+      ],
+      "rqspf": [
+        5.4,
+        4.0,
+        1.42
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六012",
+      "league": "法甲",
+      "home": "布雷斯特",
+      "away": "马赛",
+      "home_en": "Brest",
+      "away_en": "Olympique de Marseille",
+      "kickoff": "2027-01-03T00:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        2.61,
         3.3,
+        2.21
+      ],
+      "rqspf": [
+        1.48,
+        4.1,
+        4.55
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六013",
+      "league": "意甲",
+      "home": "罗马",
+      "away": "弗洛西诺",
+      "home_en": "AS Roma",
+      "away_en": "Frosinone",
+      "kickoff": "2027-01-03T01:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.31,
+        5.3,
+        5.33
+      ],
+      "rqspf": [
+        1.86,
+        4.2,
+        2.75
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六014",
+      "league": "英超",
+      "home": "伯恩茅斯",
+      "away": "维拉",
+      "home_en": "AFC Bournemouth",
+      "away_en": "Aston Villa",
+      "kickoff": "2027-01-03T01:30:00+08:00",
+      "hc": -1,
+      "spf": [
+        2.02,
+        3.4,
+        2.86
+      ],
+      "rqspf": [
+        4.0,
+        3.9,
+        1.58
+      ],
+      "pinnacle": [],
+      "single": true
+    },
+    {
+      "id": "周六015",
+      "league": "西甲",
+      "home": "皇家社会",
+      "away": "奥萨苏纳",
+      "home_en": "Real Sociedad",
+      "away_en": "Osasuna",
+      "kickoff": "2027-01-03T01:30:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.48,
+        4.0,
+        4.68
+      ],
+      "rqspf": [
+        2.5,
         3.45,
+        2.23
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六016",
+      "league": "意甲",
+      "home": "蒙扎",
+      "away": "AC米兰",
+      "home_en": "Monza",
+      "away_en": "AC Milan",
+      "kickoff": "2027-01-03T03:45:00+08:00",
+      "hc": 1,
+      "spf": [
+        4.32,
+        3.75,
+        1.56
+      ],
+      "rqspf": [
+        2.03,
+        3.5,
+        2.77
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六017",
+      "league": "西甲",
+      "home": "西班牙人",
+      "away": "巴萨",
+      "home_en": "Espanyol",
+      "away_en": "FC Barcelona",
+      "kickoff": "2027-01-03T04:00:00+08:00",
+      "hc": 2,
+      "spf": [],
+      "rqspf": [
+        2.61,
+        4.25,
+        1.92
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六018",
+      "league": "法甲",
+      "home": "图卢兹",
+      "away": "昂热",
+      "home_en": "Toulouse",
+      "away_en": "Angers",
+      "kickoff": "2027-01-03T04:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.29,
+        4.6,
+        6.8
+      ],
+      "rqspf": [
+        1.95,
+        3.7,
+        2.81
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六019",
+      "league": "法甲",
+      "home": "特鲁瓦",
+      "away": "雷恩",
+      "home_en": "Troyes",
+      "away_en": "Rennes",
+      "kickoff": "2027-01-03T04:00:00+08:00",
+      "hc": 1,
+      "spf": [
+        3.45,
+        3.65,
+        1.74
+      ],
+      "rqspf": [
+        1.83,
+        3.7,
+        3.1
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六020",
+      "league": "法甲",
+      "home": "洛里昂",
+      "away": "欧塞尔",
+      "home_en": "Lorient",
+      "away_en": "AJ Auxerre",
+      "kickoff": "2027-01-03T04:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.56,
+        3.4,
+        4.9
+      ],
+      "rqspf": [
+        2.92,
+        3.2,
+        2.07
+      ],
+      "pinnacle": [],
+      "single": false
+    },
+    {
+      "id": "周六021",
+      "league": "法甲",
+      "home": "摩纳哥",
+      "away": "尼斯",
+      "home_en": "AS Monaco",
+      "away_en": "OGC Nice",
+      "kickoff": "2027-01-03T04:00:00+08:00",
+      "hc": -1,
+      "spf": [
+        1.72,
+        3.55,
+        3.62
+      ],
+      "rqspf": [
+        3.17,
+        3.6,
         1.83
       ],
       "pinnacle": [],
       "single": false
     },
     {
-      "id": "周五007",
-      "league": "英冠",
-      "home": "德比郡",
-      "away": "布莱克本",
-      "home_en": "Derby County",
-      "away_en": "Blackburn Rovers",
-      "kickoff": "2027-01-01T23:00:00+08:00",
+      "id": "周六022",
+      "league": "葡超",
+      "home": "里斯本",
+      "away": "圣克拉拉",
+      "home_en": "Sporting CP",
+      "away_en": "Santa Clara",
+      "kickoff": "2027-01-03T04:30:00+08:00",
       "hc": -1,
       "spf": [
-        2.1,
-        3.06,
-        2.97
+        1.19,
+        5.2,
+        9.5
       ],
       "rqspf": [
-        4.45,
-        3.72,
-        1.55
-      ],
-      "pinnacle": [],
-      "single": false
-    },
-    {
-      "id": "周五008",
-      "league": "英冠",
-      "home": "伯恩利",
-      "away": "谢菲联",
-      "home_en": "Burnley",
-      "away_en": "Sheffield United",
-      "kickoff": "2027-01-02T01:30:00+08:00",
-      "hc": 1,
-      "spf": [
-        2.9,
-        3.15,
-        2.1
-      ],
-      "rqspf": [
-        1.55,
-        3.8,
-        4.35
-      ],
-      "pinnacle": [],
-      "single": false
-    },
-    {
-      "id": "周五009",
-      "league": "英超",
-      "home": "利兹联",
-      "away": "埃弗顿",
-      "home_en": "Leeds United",
-      "away_en": "Everton",
-      "kickoff": "2027-01-02T04:00:00+08:00",
-      "hc": -1,
-      "spf": [
-        1.65,
-        3.3,
-        4.35
-      ],
-      "rqspf": [
-        3.25,
-        3.25,
-        1.91
+        1.74,
+        3.65,
+        3.45
       ],
       "pinnacle": [],
       "single": false
